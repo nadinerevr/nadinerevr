@@ -13,6 +13,7 @@ I enjoy building reliable hardware prototypes, clean web interfaces, and thought
 #### Featured Projects
 - **[Personal Portfolio Website](https://nadinerevr.github.io/)** ([Source](https://github.com/nadinerevr/nadinerevr.github.io)) — Clean editorial minimalist portfolio built with semantic HTML5, modern CSS3, responsive layout, light/dark mode, and interactive role filtering.
 - **[Team Budget & Expense Tracker](https://nadinerevr.github.io/team-budget-tracker/)** ([Source](https://github.com/nadinerevr/team-budget-tracker)) — Interactive web dashboard for multi-division team budgeting with real-time KPI totals, utilization bars, expense filtering, and one-click CSV export.
+- **[Electronics Quick Reference Tool](https://nadinerevr.github.io/electronics-quick-reference/)** ([Source](https://github.com/nadinerevr/electronics-quick-reference)) — Interactive STEM browser utility with an Ohm’s Law & Power solver, live SVG 4-band resistor color-code decoder, and RC circuit time-constant & cutoff frequency calculator.
 
 ---
 
